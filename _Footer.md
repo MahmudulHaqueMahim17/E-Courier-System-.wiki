@@ -12,7 +12,7 @@ Decisions Needed
 
 **Action**
 
-1. Create trello board in trello and
+1.Create trello board in trello and
 invite other team members - MD -(30.10.19)
 
 2.Create a workspace in slack
