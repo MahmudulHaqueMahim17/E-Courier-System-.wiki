@@ -1,6 +1,6 @@
 **Meeting Agenda**
 Date/Location :30-October-2019 at NSU Library
-Attendees : Sabrina(SA) , Aqib(AB) , Mahmudul(ML) , Manas(MS)
+Attendees : Sabrina(SA) , Aqib(AB) , Mahmudul(MD) , Manas(MS)
 Start Time : 11.00 am
 End Time : 12.00pm
 Decisions Needed
